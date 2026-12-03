@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "skills": {
+    "find-a-skill": {
+      "source": "registry:skillmd/find-a-skill",
+      "digest": "sha256:548b3a322076c15cfba34546015d574f3d054ffa0aa9ea90821222393fe53713",
+      "agents": [
+        "cline"
+      ],
+      "mode": {
+        "cline": "canonical"
+      }
+    },
+    "frontend-design": {
+      "source": "registry:anthropic/frontend-design",
+      "commit_sha": "9d2f1ae187231d8199c64b5b762e1bdf2244733d",
+      "digest": "sha256:665c585455decbcb02116bc928adf5148b9cd0f67b7eb4908c8c0d647c00f68a",
+      "agents": [
+        "cline"
+      ],
+      "mode": {
+        "cline": "canonical"
+      }
+    }
+  }
+}
